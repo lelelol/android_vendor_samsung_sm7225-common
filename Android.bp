@@ -28540,45 +28540,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.wifi@1.0-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.wifi@1.0-service",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libnl",
-                "libutils",
-                "libhwbinder",
-                "libwifi-hal",
-                "libwifi-system-iface",
-                "android.hardware.wifi@1.0",
-                "android.hardware.wifi@1.1",
-                "android.hardware.wifi@1.2",
-                "android.hardware.wifi@1.3",
-                "android.hardware.wifi@1.4",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "macloader",
     owner: "samsung",
     target: {
@@ -29504,14 +29465,6 @@ cc_prebuilt_binary {
     },
     prefer: true,
     relative_install_path: "hw",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "install-recovery",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/install-recovery.sh",
-    filename: "install-recovery.sh",
     soc_specific: true,
 }
 
